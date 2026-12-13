@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1" name="viewport"/>
+  <meta content="dark" name="color-scheme"/>
+  <meta content="Follow a time entry through Bronze, Silver and Gold." name="description"/>
+  <meta content="Carlos Dutra" name="author"/>
+  <title>Medallion architecture · Carlos Dutra</title>
+    <link href="../../assets/vendor/bootstrap/bootstrap.min.css" rel="stylesheet"/>
+  <link href="../../assets/css/theme.css?v=4" rel="stylesheet"/>
+  <link href="../../assets/css/medallion.css" rel="stylesheet">
+ </head>
+ <body data-page="medallion" data-project-id="" data-root="../../">
+  <a class="skip-link" data-copy="interface.skipLink" href="#main-content">Skip to content</a>
+  <header class="site-header sticky-top">
+   <nav aria-label="Main navigation" class="navbar navbar-expand-lg" data-copy-attribute="interface.mainNavigation:aria-label">
+    <div class="container py-2">
+     <a class="navbar-brand fw-bold" data-route="home" href="../../">Carlos Dutra<span aria-hidden="true" class="brand-mark">.</span></a>
+     <div class="language-switcher btn-group btn-group-sm ms-auto me-2 ms-lg-3 me-lg-0 order-lg-3" role="group" aria-labelledby="language-label">
+      <span class="visually-hidden" id="language-label">Language</span>
+      <button aria-label="English" aria-pressed="true" class="btn btn-language active" data-locale="en" type="button">🇺🇸</button>
+      <button aria-label="Português" aria-pressed="false" class="btn btn-language" data-locale="pt-BR" type="button">🇧🇷</button>
+      <button aria-label="Español" aria-pressed="false" class="btn btn-language" data-locale="es" type="button">🇪🇸</button>
+      <button aria-label="Français" aria-pressed="false" class="btn btn-language" data-locale="fr" type="button">🇫🇷</button>
+     </div>
+     <button aria-controls="portfolioNav" aria-expanded="false" aria-label="Toggle navigation" class="navbar-toggler" data-bs-target="#portfolioNav" data-bs-toggle="collapse" data-copy-attribute="interface.toggleNavigation:aria-label" type="button">
+      <span class="navbar-toggler-icon">
+      </span>
+     </button>
+     <div class="collapse navbar-collapse order-lg-2" id="portfolioNav">
+      <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-3">
+       <li class="nav-item">
+        <a class="nav-link" data-copy="nav.about" data-route="about" href="../../about/">About</a>
+       </li>
+       <li class="nav-item">
+        <a class="nav-link" data-copy="nav.work" data-route="projects" href="../../projects/">Projects</a>
+       </li>
+       <li class="nav-item">
+        <a class="nav-link" data-copy="nav.experience" data-route="experience" href="../../experience/">Experience</a>
+       </li>
+       <li class="nav-item"><a class="nav-link" data-copy="nav.education" data-route="education" href="../../education/">Education</a></li>
+       <li class="nav-item">
+        <a class="nav-link" data-copy="nav.contact" data-route="contact" href="../../#contact">Contact</a>
+       </li>
+       <li class="nav-item my-2 my-lg-0">
+        <a class="btn btn-primary btn-sm d-inline-flex align-items-center gap-2 text-nowrap" data-resume-download download href="../../assets/resumes/carlos-dutra-en.pdf">
+         <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" aria-hidden="true" focusable="false" viewBox="0 0 16 16">
+           <path d="M.5 9.9a.5.5 0 0 1 .5.5v2.5a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-2.5a.5.5 0 0 1 1 0v2.5a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2v-2.5a.5.5 0 0 1 .5-.5"/>
+           <path d="M7.646 11.854a.5.5 0 0 0 .708 0l3-3a.5.5 0 0 0-.708-.708L8.5 10.293V1.5a.5.5 0 0 0-1 0v8.793L5.354 8.146a.5.5 0 1 0-.708.708z"/>
+         </svg>
+         <span data-copy="nav.downloadResume">Download résumé</span>
+        </a>
+       </li>
+      </ul>
+     </div>
+    </div>
+   </nav>
+  </header>
+  <main class="container medallion py-4 py-md-5" id="main-content">
+   <a class="medallion-back" data-copy="nav.work" data-route="projects" href="../../projects/">Projects</a>
+   <h1 data-copy="medallion.heading">How does medallion architecture work?</h1>
+   <p class="medallion-intro" data-copy="medallion.description">Follow a time entry through Bronze, Silver and Gold.</p>
+
+   <section class="medallion-board" aria-labelledby="pipeline-title">
+    <h2 class="visually-hidden" id="pipeline-title" data-copy="medallion.pipeline">Data pipeline</h2>
+    <ol class="medallion-flow">
+     <li><button type="button" data-stage="source" data-copy="medallion.layers.source" aria-current="step">Source</button></li>
+     <li><button type="button" data-stage="bronze">Bronze</button></li>
+     <li><button type="button" data-stage="silver">Silver</button></li>
+     <li><button type="button" data-stage="gold">Gold</button></li>
+    </ol>
+    <div class="medallion-controls">
+     <button class="btn btn-primary" type="button" id="run-demo" data-copy="medallion.controls.run">Run</button>
+     <button class="btn btn-outline-light" type="button" id="previous-scene" data-copy="medallion.controls.previous">Back</button>
+     <button class="btn btn-outline-light" type="button" id="next-scene" data-copy="medallion.controls.next">Next</button>
+     <button class="btn btn-outline-light" type="button" id="reset-demo" data-copy="medallion.controls.reset">Reset</button>
+     <button class="btn btn-outline-light" type="button" id="simulate-correction" data-copy="medallion.controls.correct">Simulate correction</button>
+    </div>
+    <div class="medallion-inspector">
+     <div>
+      <h2 id="scene-title"></h2>
+      <p id="scene-description"></p>
+      <details id="format-details" hidden>
+       <summary data-copy="medallion.format.label">NDJSON → Parquet</summary>
+       <p data-copy="medallion.format.description">Each batch arrives as NDJSON. Its Parquet copy is checked for the same row count.</p>
+       <p id="format-count"></p>
+      </details>
+      <button class="medallion-total" type="button" id="team-total" hidden aria-controls="record-panel" aria-expanded="false">
+       <span data-copy="medallion.balance">Team balance</span>
+       <strong id="balance-value"></strong>
+      </button>
+      <p class="medallion-note" id="correction-note" hidden></p>
+     </div>
+     <div id="record-panel">
+      <table class="medallion-table" id="record-table">
+       <caption id="row-count"></caption>
+       <thead><tr>
+        <th scope="col" data-copy="medallion.columns.id">Entry</th>
+        <th scope="col" data-copy="medallion.columns.version">Version</th>
+        <th scope="col" data-copy="medallion.columns.value">Value</th>
+       </tr></thead>
+       <tbody id="record-rows"></tbody>
+      </table>
+      <p class="medallion-note" id="record-note"></p>
+     </div>
+    </div>
+    <p class="visually-hidden" role="status" id="scene-status"></p>
+   </section>
+
+   <div class="medallion-share">
+    <button class="btn btn-outline-light" type="button" id="share-scene" data-copy="medallion.controls.share">Copy scene link</button>
+    <input class="form-control" type="text" readonly hidden id="scene-link" data-copy-attribute="medallion.controls.share:aria-label" aria-label="Copy scene link">
+    <span role="status" id="share-status"></span>
+   </div>
+   <noscript>This interactive demo requires JavaScript.</noscript>
+  </main>
+  <footer class="container site-footer py-4">
+   <p class="mb-0" data-copy="contact.footer">Built with curiosity, a little healthy skepticism, and fewer spreadsheets than strictly necessary.</p>
+  </footer>
+  <script defer="" src="../../assets/vendor/bootstrap/bootstrap.bundle.min.js">
+  </script>
+  <script src="../../src/main.js" type="module">
+  </script>
+ </body>
+</html>
