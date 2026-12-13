@@ -16,6 +16,10 @@ Open <http://localhost:8000/>. English is the default. The language switch updat
 
 The site uses a local copy of Bootstrap 5.3.3 and native browser JavaScript modules. No package installation, build step, or CDN connection is required to preview it.
 
+## Interactive demo
+
+Open the Medallion Architecture card in Projects or visit `/demos/medallion-architecture/` on the local preview. Follow a fictional time entry through Bronze, Silver and Gold, then simulate a correction. The share button opens the selected scene in the current language. See the [validation guide](specs/012-demo-arquitetura-medalhao/quickstart.md).
+
 ## Résumé downloads
 
 The navigation downloads a PDF in the active language. The four PDFs use the supplied English LinkedIn profile as their editorial source. Update the localized copy in `scripts/resume-copy.mjs`, then run `node scripts/build-resumes.mjs` with Node.js and Chrome installed. Set `CHROME_BIN` if the Chrome executable has a different name.
